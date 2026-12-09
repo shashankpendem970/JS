@@ -23,3 +23,27 @@ console.log(Number.length)
 //++++++++++++++++++++++ Maths ++++++++++++++++++++++++++++
 
 //Math is library which provide mutliple built -in fucntion
+
+console.log(Math.abs(-4))
+
+console.log(Math.round(4.67))
+
+console.log(Math.ceil(4.3))
+
+
+// ***** the most important method is random
+// Math.random() generates a random number between 0 and 1
+console.log(Math.random())
+//trick
+console.log(Math.random()*10) 
+//there is chance we can get 0 also because 0.012*10 ==0.12
+//to avoid this we 1 to the number so that the number between 1 to 10 only
+console.log((Math.random()*10)+1)
+
+console.log(Math.floor(Math.random()*10))
+
+// we can limit the range
+const min=10
+const max=20
+
+console.log(Math.floor(Math.random()*(max-min+1))+min)
