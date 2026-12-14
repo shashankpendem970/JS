@@ -1,4 +1,4 @@
-const tinderUser=new Object()
+const tinderUser=new Object();
 //console.log(tinderuser)
 //we can declare in another way 
 //const tinderuser={}
@@ -32,7 +32,7 @@ const obj5={...obj1,...obj2}
 console.log(obj5,"\n")
 
 //we can also access all the keys using loops
-const tinder=tinderUser
+const tinder=tinderUser;
 console.log(Object.keys(tinder)) 
 //it give an array of all keys so that we can access it using for loop
 console.log(Object.values(tinder),'\n\n')
@@ -53,3 +53,38 @@ const user=[
 ]
 //acessing
 console.log(user[0].email+'\n')
+
+//++++++++++++++++++++ imp ++++++++++++++++++++++//
+//we can aslo check weather a key value is present or not
+console.log(user[0].hasOwnProperty("email"))
+console.log(user[0].hasOwnProperty("gmail"))
+
+//we can check weather a declared object is an object or not
+console.log(tinder.constructor())
+
+//all the properties and binded one obejct into another
+let parent = {
+    country: "India"
+};
+
+let child = Object.create(parent);
+//it does not displays it gives answer when you needed
+console.log(parent.isPrototypeOf(child));
+console.log(child.country)
+
+
+//Example 1: E-commerce website
+//You can create a common user prototype and inherit its functionality.
+
+let users = {
+    login() {
+        console.log("User logged in");
+    }
+};
+
+let admin = Object.create(user);
+let customer = Object.create(user);
+
+console.log(user.isPrototypeOf(admin));    // true
+console.log(user.isPrototypeOf(customer)); // true
+//parent.isPrototypeOf(child)
