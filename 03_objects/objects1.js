@@ -2,12 +2,12 @@ const tinderUser=new Object()
 //console.log(tinderuser)
 //we can declare in another way 
 //const tinderuser={}
-console.log(tinderUser)
+console.log(tinderUser,'\n')
 tinderUser.id="123abc"
 tinderUser.name="shashank"
 tinderUser.isloggedin=false
-console.log(tinderUser)
-
+console.log(tinderUser,'\n')
+ 
 const regularUser={
     email:"some@gmail.com",
     fullname:{
@@ -17,10 +17,23 @@ const regularUser={
         }
     }
 }
-console.log(regularUser.fullname)
+console.log(regularUser.fullname,"\n")
 
 const obj1={1:"a",2:"b"}
 const obj2={3:"c",4:"d"}
-//const obj3={obj1,obj2}
-const obj3=Object.assign(obj1,obj2)//combines all objets as single one
-console.log(obj3)
+//this is one way of using objects
+const obj3={obj1,obj2}
+console.log(obj3,"\n")
+//combines all objets as single one 
+const obj4=Object.assign({},obj1,obj2)
+console.log(obj4,"\n")
+//we can a speard operator
+const obj5={...obj1,...obj2}
+console.log(obj5,"\n")
+
+//we can also access all the keys using loops
+const tinder=tinderUser
+console.log(Object.keys(tinder)) 
+//it give an array of all keys so that we can access it using for loop
+console.log(Object.values(tinder))
+//we can also access all the values as an array
