@@ -35,5 +35,21 @@ console.log(obj5,"\n")
 const tinder=tinderUser
 console.log(Object.keys(tinder)) 
 //it give an array of all keys so that we can access it using for loop
-console.log(Object.values(tinder))
+console.log(Object.values(tinder),'\n\n')
 //we can also access all the values as an array
+
+//************** imp ****************//
+//we can convert our object key-values into an array
+console.log(Object.entries(tinder),'\n')
+
+// we can also written objects in an array
+const user=[
+    {   name:"shashank",
+        email:"sunny@gamil.com"},
+    {   name:"bharath",
+        email:"bunny@gamil.com"},
+    {   name:"yashwanth",
+        email:"minny@gamil.com"}
+]
+//acessing
+console.log(user[0].email+'\n')
